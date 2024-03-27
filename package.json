@@ -1,9 +1,9 @@
 {
   "name": "brekekephone-invoke-example",
-  "version": "0.0.1",
+  "version": "2.14.1",
   "private": true,
   "scripts": {
-    "start": "react-native start",
+    "start": "node init && react-native start",
     "android": "react-native run-android",
     "ios": "react-native run-ios",
     "lint": "eslint --fix .",
